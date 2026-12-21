@@ -63,7 +63,7 @@ Performance varies depending on environment (open foggy streets, indoor apartmen
 
 | Device / Chipset | GPU | Render Scale | Typical FPS | Notes |
 | :--- | :--- | :---: | :---: | :--- |
-| **Unisoc T606 / UMS9230** (TECNO KN3) | **Mali-G57** | 100% | **50 – 60 FPS** (up to 60 FPS) | Smooth indoors & outdoors depending on environment |
+| **Unisoc T7250** (TECNO KN3) | **Mali-G57** | 100% | **50 – 60 FPS** (up to 60 FPS) | Smooth indoors & outdoors depending on environment |
 | **MediaTek Helio G99** (MT6789) | **Mali-G57 MC2** | 100% | **55 – 60 FPS** (up to 60 FPS) | Near-locked 60 FPS across streets & Wood Side Apartments |
 | **Snapdragon 439** | **Adreno 505** (Vulkan 1.1) | 50% – 75% | **30 – 45 FPS** | Playable with 30 FPS cap / lower render scale |
 | **Mid-Range / Flagship** (Snapdragon 7xx/8xx, Dimensity) | **Adreno 6xx/7xx / Mali-G7x+** | 100% – 200% | **60 – 90 FPS** | Supports 90 FPS mode on 90Hz/120Hz screens |
