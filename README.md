@@ -1,23 +1,40 @@
-# Silent Hill 2: Restless Dreams — Native Android ARM64 Port
+# Silent Hill 2: Restless Dreams — Native Android ARM64 Port (50–60 FPS on Unisoc T7250)
 
 ![Platform](https://img.shields.io/badge/Platform-Android%20ARM64-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Graphics](https://img.shields.io/badge/Graphics-Vulkan%201.1%2B-AC162C?style=flat-square&logo=vulkan&logoColor=white)
-![Framerate](https://img.shields.io/badge/FPS-30%20%2F%2060%20%2F%2090%20FPS-DC2626?style=flat-square)
+![Framerate](https://img.shields.io/badge/FPS-50%E2%80%9360%20on%20Unisoc%20T7250%20%7C%20up%20to%2090%20FPS-DC2626?style=flat-square)
+![Engine](https://img.shields.io/badge/Static%20Recompilation-No%20Emulator%2FJIT-2563EB?style=flat-square)
 ![Camera](https://img.shields.io/badge/Camera-Free%20TPP%20%2F%20Classic%20Fixed-18181B?style=flat-square)
 ![Release](https://img.shields.io/badge/Status-Early%20Release-F59E0B?style=flat-square)
 
-A **native Android (`arm64-v8a`) Vulkan 1.1+ static recompilation port** of the original Xbox release of ***Silent Hill 2: Restless Dreams*** (USA).
+> **Silent Hill 2 on Android, running natively — no x86 emulator, no JIT, no BIOS.** Stable **50–60 FPS on a budget Unisoc T7250 (Mali-G57, TECNO KN3)** at 100% render scale, and up to **90 FPS** on higher-end phones.
 
-Unlike traditional emulators, the original Xbox executable is statically recompiled directly to native ARM64 machine code with a custom Vulkan 1.1+ renderer and mobile-focused optimizations — enabling smooth **50–60 FPS** even on budget Unisoc / Mali-G57 smartphones and **up to 90 FPS** on higher-end devices.
+A **native Android (`arm64-v8a`) Vulkan 1.1+ static recompilation port** of the original Xbox release of ***Silent Hill 2: Restless Dreams*** (USA). The Xbox executable is statically recompiled directly into native ARM64 code with a custom mobile Vulkan renderer — so it runs as a regular Android app instead of translating x86 instructions on the fly.
+
+Looking for **Silent Hill 2 Android**, **original Xbox port**, **native ARM64 static recompilation**, **Vulkan 1.1**, **Mali-G57 / Unisoc T7250 60 FPS**, or **no-emulator Xbox gaming**? You're in the right place.
+
+<!--
+  DEMO PLACEHOLDER: drop a 10–20s gameplay clip + 2 screenshots here to boost conversions, e.g.
+  ![Gameplay on Unisoc T7250](docs/demo-t7250.gif)
+  See CONTRIBUTING / Docs section before committing large media (keep GIF < 10 MB).
+-->
 
 > **Disclaimer**: No copyrighted game files, ISOs, or recompiled binaries are distributed here. You must supply your own legally dumped original Xbox **`Silent Hill 2 - Restless Dreams.iso` (USA)**.
 > Source code is kept closed-source during early development.
 
 ---
 
+## Quick Start (TL;DR)
+
+1. Download the latest APK from [**Releases**](https://github.com/luhaouyu/SilentHill2-Port/releases).
+2. Put your own legally dumped USA ISO at `/storage/emulated/0/SilentHill2/Silent Hill 2 - Restless Dreams.iso`.
+3. Launch, grant **All files access**, and play. Full steps below.
+
+---
+
 ## Download
 
-Get the latest APK from the [**Releases**](https://github.com/luhaouyu/SilentHill2-Port/releases) page.
+Get the latest APK from the [**Releases**](https://github.com/luhaouyu/SilentHill2-Port/releases) page. Give the repo a **★ Star / Watch** if you want to be notified when new builds drop.
 
 ---
 
@@ -112,11 +129,41 @@ Performance varies depending on environment (open foggy streets, indoor apartmen
 
 This is an **Early Release** — if you encounter any crash, freeze, graphical glitch, or performance issue, please open an [Issue](https://github.com/luhaouyu/SilentHill2-Port/issues) and include:
 1. Your **device model**, **SoC/GPU**, and **Android version**.
-2. The **APK version** you tested (e.g. `v1.0.2-early`).
+2. The **APK version** you tested (e.g. `v1.0.3-early`).
 3. Diagnostic log files from your phone:
    - `/storage/emulated/0/SilentHill2/silenthill2.log`
    - `/storage/emulated/0/SilentHill2/logs/crash_latest.log` or `freeze_latest.log` *(if present)*
 4. Screenshots or a short screen recording if it is a visual/camera bug.
+
+---
+
+## Community & Device Reports
+
+- **Discussions**: share your FPS numbers, screenshots, and settings in [GitHub Discussions](https://github.com/luhaouyu/SilentHill2-Port/discussions).
+- **Found a bug?** Open an [Issue](https://github.com/luhaouyu/SilentHill2-Port/issues) with the logs listed above.
+- **Testing on a new chipset?** Post your **device / SoC / Android version / render scale / average FPS** in Discussions — it goes straight into the compatibility table above.
+
+## FAQ
+
+**Is this an emulator?** No. It is a static recompilation of the original Xbox XBE into native ARM64 C++/machine code — no x86 emulator layer, no dynamic JIT at runtime, no BIOS required.
+
+**Do I need an ISO? Where do I get one?** Yes, you must dump your own legally owned original Xbox USA disc as an XISO (`.iso`). No game files are included or linked here.
+
+**Why 50–60 FPS on the Unisoc T7250?** The native ARM64 recompile removes x86 translation overhead, and the Vulkan 1.1+ TBDR path avoids mid-frame tile flushes with cached pipelines and staging buffers. If your device is slower, set **Render Scale** to `75%` or enable the **30 FPS** cap in `SETTINGS → PERFORMANCE`.
+
+**Will updating the APK erase my saves?** No — saves live in `/storage/emulated/0/SilentHill2/hdd/E/` and are untouched by updates.
+
+## More Native Android Ports
+
+| Port | Platform | Link |
+| :--- | :--- | :--- |
+| **Bloody Roar: Extreme** | Original Xbox | [BloodyRoarExtreme-Port](https://github.com/luhaouyu/BloodyRoarExtreme-Port) |
+| **Beat Down: Fists of Vengeance** | Original Xbox | [BeatDown-Port](https://github.com/luhaouyu/BeatDown-Port) |
+| **NBA Street V3** | Original Xbox | [NBAStreetV3-Port](https://github.com/luhaouyu/NBAStreetV3-Port) |
+| **Jet Set Radio Future** | Original Xbox | [JSRF-Port](https://github.com/luhaouyu/JSRF-Port) |
+| **Gods Eater Burst** | PSP | [GodsEaterBurst-Port](https://github.com/luhaouyu/GodsEaterBurst-Port) |
+| **The Simpsons: Road Rage** | Original Xbox | [RoadRage-Android](https://github.com/luhaouyu/RoadRage-Android) |
+| **Resident Evil 4 Wii Edition** | Wii | [RE4Wii-Android](https://github.com/luhaouyu/RE4Wii-Android) |
 
 ---
 
