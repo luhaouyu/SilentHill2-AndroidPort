@@ -11,8 +11,6 @@
 
 A **native Android (`arm64-v8a`) Vulkan 1.1+ static recompilation port** of the original Xbox release of ***Silent Hill 2: Restless Dreams*** (USA). The Xbox executable is statically recompiled directly into native ARM64 code with a custom mobile Vulkan renderer — so it runs as a regular Android app instead of translating x86 instructions on the fly.
 
-Looking for **Silent Hill 2 Android**, **original Xbox port**, **native ARM64 static recompilation**, **Vulkan 1.1**, **Mali-G57 / Unisoc T7250 60 FPS**, or **no-emulator Xbox gaming**? You're in the right place.
-
 <!--
   DEMO PLACEHOLDER: drop a 10–20s gameplay clip + 2 screenshots here to boost conversions, e.g.
   ![Gameplay on Unisoc T7250](docs/demo-t7250.gif)
@@ -161,11 +159,7 @@ This is an **Early Release** — if you encounter any crash, freeze, graphical g
 | **Beat Down: Fists of Vengeance** | Original Xbox | [BeatDown-Port](https://github.com/luhaouyu/BeatDown-Port) |
 | **NBA Street V3** | Original Xbox | [NBAStreetV3-Port](https://github.com/luhaouyu/NBAStreetV3-Port) |
 | **Jet Set Radio Future** | Original Xbox | [JSRF-Port](https://github.com/luhaouyu/JSRF-Port) |
-| **Gods Eater Burst** | PSP | [GodsEaterBurst-Port](https://github.com/luhaouyu/GodsEaterBurst-Port) |
-| **The Simpsons: Road Rage** | Original Xbox | [RoadRage-Android](https://github.com/luhaouyu/RoadRage-Android) |
-| **Resident Evil 4 Wii Edition** | Wii | [RE4Wii-Android](https://github.com/luhaouyu/RE4Wii-Android) |
 
----
 
 ## Credits & Acknowledgements
 - ***Silent Hill 2: Restless Dreams*** © Konami / Team Silent.
